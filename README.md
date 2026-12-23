@@ -1,8 +1,11 @@
 # OmniDesk
 
-Offline utility app for Android 16+: Khata and trips in rupees, notes, PDF reader, PDF studio with
+Offline utility app for Android: Khata and trips in rupees, notes, PDF reader, PDF studio with
 document scanner and auto-capture camera, photo/PDF size reducer, sheets and documents,
 backup/restore, app lock and due-date reminders.
+
+## 📥 Download APK
+Download the latest Android APK directly from [GitHub Releases](https://github.com/MananCoder4747/OmniDesk/releases).
 
 ## Get the APK with GitHub (no Android Studio needed)
 1. Create a **private** repository and upload everything in this folder, including the hidden `.github` folder.
