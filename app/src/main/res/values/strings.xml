@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">OmniDesk</string>
+    <string name="dashboard_subtitle">Everything you need, offline</string>
+    <string name="tool_khata">Khata &amp; Trips</string>
+    <string name="tool_khata_desc">Lend, borrow and split expenses</string>
+    <string name="tool_notes">Smart Notes</string>
+    <string name="tool_notes_desc">Notes and checklists</string>
+    <string name="tool_studio">PDF Studio</string>
+    <string name="tool_studio_desc">Photos and PDFs</string>
+    <string name="tool_reader">PDF Reader</string>
+    <string name="tool_reader_desc">Open and read PDFs</string>
+    <string name="tool_compress">Reduce Size</string>
+    <string name="tool_compress_desc">Fit upload limits</string>
+    <string name="tool_tools">Calculators</string>
+    <string name="tool_tools_desc">EMI, GST, age, percentage</string>
+    <string name="tool_office">Sheets &amp; Docs</string>
+    <string name="tool_office_desc">Tables and documents</string>
+    <string name="to_receive">You will get</string>
+    <string name="to_pay">You owe</string>
+    <string name="back">Back</string>
+</resources>
